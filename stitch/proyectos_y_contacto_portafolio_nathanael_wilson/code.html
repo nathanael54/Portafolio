@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nathanael Wilson - Portafolio</title>
+<!-- BEGIN: Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- END: Tailwind CDN -->
+<!-- BEGIN: Tailwind Configuration -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandRed: '#E11D48',
+            brandDark: '#0A0A0A',
+            cardDark: '#171717',
+          }
+        }
+      }
+    }
+  </script>
+<!-- END: Tailwind Configuration -->
+<!-- BEGIN: Custom Typography Styles -->
+<style data-purpose="typography">
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .text-gradient-red {
+      background: linear-gradient(90deg, #E11D48 0%, #FB7185 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+<!-- END: Custom Typography Styles -->
+<!-- BEGIN: UI Effects -->
+<style data-purpose="ui-effects">
+    .project-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 30px -10px rgba(225, 29, 72, 0.3);
+    }
+    .project-card {
+      transition: all 0.3s ease;
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: #0A0A0A;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #E11D48;
+      border-radius: 10px;
+    }
+  </style>
+<!-- END: UI Effects -->
+</head>
+<body class="bg-brandDark text-gray-100 custom-scrollbar">
+<!-- BEGIN: ProjectsSection -->
+<section class="py-16 px-6 lg:px-20" data-purpose="portfolio-grid" id="proyectos">
+<div class="max-w-7xl mx-auto">
+<div class="mb-12">
+<h2 class="text-3xl md:text-4xl font-bold mb-4">Mis <span class="text-gradient-red">Proyectos</span></h2>
+<div class="h-1 w-20 bg-brandRed rounded-full"></div>
+</div>
+<!-- Projects Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Project 1: Restaurant Web -->
+<article class="project-card bg-cardDark border border-zinc-800 rounded-2xl overflow-hidden" data-purpose="project-item">
+<img alt="Restaurant web project" class="w-full h-48 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyLD2JsYoj5EgUGQnb1GC_1x6PCHD77VTfAXx-1vZzutZ05hmWO85W0ztttY5siao4JTyKfNPU98NI_HwDoYb65-iiY4mICfr8yUsOIPGYswlnIxt6_WW0xu-3JYKC_IV7UrNpAbZeNW_O2ZiUEOA96w0f788WWzpUkahTxGOCxVwxJfyuoZQJd01b83TevUL-sWB4GWt6ij8sV0dmXQTJDBGVMT612HVMq7kzDB7S5JFk8RCf-CqdO5wsjQSIoSLBkKRGMA5EsguP"/>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">Restaurant Web</h3>
+<p class="text-gray-400 text-sm mb-4">Plataforma moderna para reservas y visualización de menú digital con diseño adaptativo.</p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-3 py-1 bg-zinc-800 text-xs rounded-full border border-zinc-700">React</span>
+<span class="px-3 py-1 bg-zinc-800 text-xs rounded-full border border-zinc-700">Tailwind</span>
+</div>
+<a class="inline-flex items-center text-brandRed font-semibold hover:underline" href="#">Ver Proyecto →</a>
+</div>
+</article>
+<!-- Project 2: Shopping Cart -->
+<article class="project-card bg-cardDark border border-zinc-800 rounded-2xl overflow-hidden" data-purpose="project-item">
+<img alt="Shopping cart system" class="w-full h-48 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAL90XTjNMHO84WBFCt7s2KOcm9qkqU7WoCUxUYBEKlbFP0eKtwFJ7cyeydTm2b8k6HHffGvPhLvXnpEJ4hS-5SZtjaiLRz7veTgpc215aNwLBDK5xuFjEragYFXLiI0tD8vAeaqlsaS7Q7vgc9lA5pKplCyeX8mIeHPVefvxSXoIKFcWLolMU8J9Y3WSPrBK3YIk4iB2_nd0iV7uPZ4XClIFOjG7pVyeSHKbAm5XyM7w7khkrBeyuM5HjGvs9MQkyI-K4ECK7scpj9"/>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">Shopping Cart System</h3>
+<div class="flex flex-wrap gap-2 mb-4">
+<p class="text-gray-400 text-sm">Sistema completo de gestión de inventario y carrito de compras dinámico con pasarela de pagos.</p>
+</div>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-3 py-1 bg-zinc-800 text-xs rounded-full border border-zinc-700">JavaScript</span>
+<span class="px-3 py-1 bg-zinc-800 text-xs rounded-full border border-zinc-700">Local Storage</span>
+</div>
+<a class="inline-flex items-center text-brandRed font-semibold hover:underline" href="#">Ver Proyecto →</a>
+</div>
+</article>
+<!-- Project 3: Corporate Site -->
+<article class="project-card bg-cardDark border border-zinc-800 rounded-2xl overflow-hidden" data-purpose="project-item">
+<img alt="Corporate site project" class="w-full h-48 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-vhRR9sHGTf7u1cDHTNcGI6mUaiss1Q37sQu_D_WrkrSFH41IIMKknd6_dNZLKg4CJDdvnypAP8syGtzONcDXRC1E4v900g4FjXM53hSPoBppqnZdEDQS5uu7m2mZYHYUjt-7rEr0wm9qRVPtm0XHS5b6w0jL72OGsxJHdCkrGqIXqGk3L-DqtriztTL8G3bT8O6QGY-bTETWr8IY0T-QjkgW5c34RGMHtOA4gicE-qgV48mpAW_AVBmT1Czy-diwJkyyX_140pfm"/>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">Corporate Site</h3>
+<p class="text-gray-400 text-sm mb-4">Sitio institucional enfocado en SEO y rendimiento óptimo para empresas de consultoría.</p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-3 py-1 bg-zinc-800 text-xs rounded-full border border-zinc-700">HTML5/CSS3</span>
+<span class="px-3 py-1 bg-zinc-800 text-xs rounded-full border border-zinc-700">SASS</span>
+</div>
+<a class="inline-flex items-center text-brandRed font-semibold hover:underline" href="#">Ver Proyecto →</a>
+</div>
+</article>
+<!-- Project 4: Personal Portfolio -->
+<article class="project-card bg-cardDark border border-zinc-800 rounded-2xl overflow-hidden" data-purpose="project-item">
+<img alt="Personal portfolio project" class="w-full h-48 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCf8U9dDCrZ7JLrKmmudPhdddv6n1s17V-zKZPX7c-d-hJNu1l_pLHdxaKkoiCXj_JCOJA_1FpO40YSgALp2M9QenDtRfJOduD5659ybdJnHlzZo97iaVFR8-sLYNSEqt44IUcgnVgKI8pAVDOlMfapIaa0lnQQ1nCJRW4TwEYMMLzS7em2Osgjy2ZoCy7HTgppT0-SVn2GPocwbHIZdGrNDrK2JVJOLejtgBIMDe_xUU1LuRuy2A2-p3hXT5DyzQkpQaMpQQejq1mY"/>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">Personal Portfolio</h3>
+<p class="text-gray-400 text-sm mb-4">Diseño minimalista y oscuro para exhibir trabajos creativos con animaciones fluidas.</p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-3 py-1 bg-zinc-800 text-xs rounded-full border border-zinc-700">Vite</span>
+<span class="px-3 py-1 bg-zinc-800 text-xs rounded-full border border-zinc-700">GSAP</span>
+</div>
+<a class="inline-flex items-center text-brandRed font-semibold hover:underline" href="#">Ver Proyecto →</a>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- END: ProjectsSection -->
+<!-- BEGIN: ContactSection -->
+<section class="py-20 px-6 lg:px-20 bg-zinc-950" data-purpose="contact-area" id="contacto">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+<!-- Contact Info -->
+<div data-purpose="contact-info">
+<h2 class="text-3xl md:text-4xl font-bold mb-6">Hablemos de tu <span class="text-gradient-red">próximo proyecto</span></h2>
+<p class="text-gray-400 mb-10 leading-relaxed">
+            Estoy disponible para nuevos retos y colaboraciones. Si tienes una idea o proyecto en mente, no dudes en contactarme.
+          </p>
+<div class="space-y-6">
+<div class="flex items-center space-x-4">
+<div class="p-3 bg-brandRed/10 rounded-lg">
+<svg class="h-6 w-6 text-brandRed" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<div>
+<p class="text-sm text-gray-500 uppercase tracking-widest font-semibold">Email</p>
+<a class="text-lg hover:text-brandRed transition-colors" href="mailto:nathanaelwilson365@gmail.com">nathanaelwilson365@gmail.com</a>
+</div>
+</div>
+<div class="flex items-center space-x-4">
+<div class="p-3 bg-brandRed/10 rounded-lg">
+<svg class="h-6 w-6 text-brandRed" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<div>
+<p class="text-sm text-gray-500 uppercase tracking-widest font-semibold">Teléfono</p>
+<a class="text-lg hover:text-brandRed transition-colors" href="tel:8292570966">829-257-0966</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Contact Form -->
+<div class="bg-cardDark p-8 rounded-2xl border border-zinc-800" data-purpose="form-container">
+<form class="space-y-4" id="contact-form">
+<div>
+<label class="block text-sm font-medium mb-2 text-gray-300">Nombre Completo</label>
+<input class="w-full bg-zinc-900 border-zinc-700 rounded-lg focus:ring-brandRed focus:border-brandRed text-white" placeholder="Tu nombre..." type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium mb-2 text-gray-300">Correo Electrónico</label>
+<input class="w-full bg-zinc-900 border-zinc-700 rounded-lg focus:ring-brandRed focus:border-brandRed text-white" placeholder="tu@email.com" type="email"/>
+</div>
+<div>
+<label class="block text-sm font-medium mb-2 text-gray-300">Mensaje</label>
+<textarea class="w-full bg-zinc-900 border-zinc-700 rounded-lg focus:ring-brandRed focus:border-brandRed text-white" placeholder="Cuéntame sobre tu proyecto..." rows="4"></textarea>
+</div>
+<button class="w-full bg-brandRed hover:bg-red-700 text-white font-bold py-3 px-6 rounded-lg transition-all duration-300 transform active:scale-95" type="submit">
+              Enviar Mensaje
+            </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- END: ContactSection -->
+<!-- BEGIN: MainFooter -->
+<footer class="py-12 border-t border-zinc-800 bg-brandDark" data-purpose="main-footer">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<div class="flex justify-center space-x-6 mb-8">
+<!-- Social Icons (Placeholders) -->
+<a class="text-gray-400 hover:text-brandRed transition-colors" data-purpose="social-link" href="#">
+<svg class="h-6 w-6 fill-current" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</a>
+<a class="text-gray-400 hover:text-brandRed transition-colors" data-purpose="social-link" href="#">
+<svg class="h-6 w-6 fill-current" viewbox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg>
+</a>
+</div>
+<p class="text-gray-500 text-sm">
+        © 2023 Nathanael Wilson. Diseñado con pasión.
+      </p>
+</div>
+</footer>
+<!-- END: MainFooter -->
+<!-- BEGIN: Form Scripts -->
+<script data-purpose="form-handlers">
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('¡Gracias por contactarme! Recibirás una respuesta pronto.');
+      this.reset();
+    });
+  </script>
+<!-- END: Form Scripts -->
+</body></html>

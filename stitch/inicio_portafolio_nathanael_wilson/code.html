@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nathanael Wilson | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@100;300;400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FF0033",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#0a0a0a",
+                        "neutral-dark": "#1a1a1a",
+                        "accent-dark": "#2a0008",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>body {
+    font-family: "Public Sans", sans-serif
+    }
+.hero-gradient {
+    background: radial-gradient(circle at 50% 50%, #2a0008 0%, #0a0a0a 100%)
+    }
+.circuit-pattern {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAjFA3kEG4fErwbyEzDOFnpIhhSmDm_Tq2GxHmBgfp_L1vB7-M6nscwLOSbDygchHjTBl9hGt4nHil-lAal2uu3CqfVgSvUIkSLwh4s2-sQDZpswLsTrz7G1ACcexLp1X3FnLmCrcifHwU9LeJboHI3Zqp3aTtW2_c57iPbrh48muREger301DBA1ztV6KmDsjERQinIBtEeIskxBCHt6tztsh-qg_WfyrrtepRd-PvM0DXOz5WlgTMAJhX9c1Z-fBjTzb5IfHEILJv);
+    opacity: 0.1
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display transition-colors duration-300">
+<div class="relative flex min-h-screen flex-col overflow-x-hidden">
+<!-- Header / Navigation -->
+<nav class="flex items-center justify-between px-6 py-6 lg:px-12 z-20">
+<div class="flex items-center gap-2">
+<div class="size-10 bg-primary rounded-lg flex items-center justify-center text-white font-black text-xl">NW</div>
+<span class="text-xl font-bold tracking-tighter dark:text-white">WILSON</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Inicio</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Proyectos</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Servicios</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Contacto</a>
+</div>
+<button class="flex items-center justify-center p-2 rounded-full bg-slate-200 dark:bg-neutral-dark">
+<span class="material-symbols-outlined text-primary">translate</span>
+</button>
+</nav>
+<!-- Hero Section -->
+<main class="relative flex-1 flex flex-col items-center justify-center px-6 py-12 lg:px-12 hero-gradient">
+<!-- Background Decorative Elements -->
+<div class="absolute inset-0 circuit-pattern z-0"></div>
+<div class="absolute top-1/4 left-1/4 size-96 bg-primary/10 rounded-full blur-[120px] z-0"></div>
+<div class="absolute bottom-1/4 right-1/4 size-96 bg-primary/5 rounded-full blur-[100px] z-0"></div>
+<div class="container mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center z-10">
+<!-- Left Content -->
+<div class="flex flex-col gap-8 order-2 lg:order-1">
+<div class="flex flex-col gap-4">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 w-fit">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+<span class="text-xs font-bold uppercase tracking-widest text-primary">Disponible para Proyectos</span>
+</div>
+<h1 class="text-5xl md:text-7xl font-black leading-tight tracking-tight dark:text-white">
+                            Nathanael <span class="text-primary">Wilson</span>
+</h1>
+<h2 class="text-xl md:text-2xl font-semibold text-slate-700 dark:text-slate-300">
+                            Especialista en Soporte Técnico &amp; Desarrollador Web
+                        </h2>
+<p class="text-lg text-slate-600 dark:text-slate-400 max-w-xl leading-relaxed">
+                            Transformando ideas en soluciones digitales y optimizando tu infraestructura tecnológica con precisión y pasión.
+                        </p>
+</div>
+<div class="flex flex-wrap gap-4">
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-xl bg-primary px-8 py-4 text-white font-bold transition-all hover:scale-105 active:scale-95 shadow-lg shadow-primary/20">
+                            Ver Proyectos
+                        </button>
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-xl border-2 border-slate-300 dark:border-neutral-700 px-8 py-4 text-slate-900 dark:text-white font-bold transition-all hover:bg-slate-100 dark:hover:bg-neutral-800">
+                            Sobre Mí
+                        </button>
+</div>
+<!-- Social Icons -->
+<div class="flex items-center gap-6 pt-4">
+<a class="text-slate-500 hover:text-primary transition-colors" href="#">
+<svg class="size-6" fill="currentColor" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</a>
+<a class="text-slate-500 hover:text-primary transition-colors" href="#">
+<svg class="size-6" fill="currentColor" viewbox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg>
+</a>
+<a class="text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl">mail</span>
+</a>
+</div>
+</div>
+<!-- Right Visual -->
+<div class="relative order-1 lg:order-2 flex justify-center items-center">
+<div class="relative w-full max-w-md aspect-square rounded-full border-4 border-primary/20 p-4">
+<div class="w-full h-full rounded-full overflow-hidden bg-accent-dark relative">
+<img class="w-full h-full object-cover opacity-50 mix-blend-overlay" data-alt="Modern high tech office setup with multiple monitors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9JvgDrVGna5Wva80Hx4DG8xNPzw4M_4IgND7PBox-yp9O1D1Ns6cNQ9S-hvFSoTUyMB9J-1hDktat3T9BvpwaIKTPDZjVw0EFb6ojjVOzuHsp-SwRNJ1ns8FySLF_QG1FK6rimbj4qa3X9s99I-uDuthUnQB4_v3_1sq2bQnWuniWoSIrFvSmL67-pZBGdhcxPo30Qy15AbdUtJCL_rEb1EGpuWWFLJD5l4zVFk5ZsbCYFa67HDPk21k5vpdMXbxmuRful-kIvyp5"/>
+<!-- Overlay Image Reference Frame -->
+<div class="absolute inset-0 flex items-center justify-center p-8">
+<div class="w-full h-full rounded-2xl overflow-hidden border border-primary/40 shadow-2xl shadow-primary/30 rotate-3">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Professional portrait of Nathanael Wilson" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAf8d6gNraZkuvZLJggAm1OgjaXzgvQMsm3dX70GOusHR1JcDCItXktRaTuYtdWYqrCXjc76hA-Y9tsXc7G3jdneBAD724X7pDYKVCyplOKz6A34Zd9oH8vB84QP2ouV9wHYUpfICK0VdYi23y1AMqUv7uXBKY0lAmM7R2K8A2IcQJWhb28sOBh4I4apy-BPZsMS84nGkWokG0hAzVpcGR-vT9_xnGajlfmc597Ld_9GmgVh5oHsSeqtLqiEQvP6M3pBHl63pqohCZ"/>
+</div>
+</div>
+</div>
+<!-- Floating Tech Tags -->
+<div class="absolute -top-4 -right-4 bg-neutral-dark border border-primary/30 p-4 rounded-xl shadow-xl backdrop-blur-sm">
+<div class="flex flex-col gap-1">
+<span class="text-xs text-slate-400 uppercase font-bold tracking-tighter">Frontend</span>
+<div class="h-1 w-12 bg-primary rounded-full"></div>
+</div>
+</div>
+<div class="absolute bottom-12 -left-8 bg-neutral-dark border border-primary/30 p-4 rounded-xl shadow-xl backdrop-blur-sm">
+<div class="flex flex-col gap-1">
+<span class="text-xs text-slate-400 uppercase font-bold tracking-tighter">Systems</span>
+<div class="h-1 w-12 bg-white rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Stats Section (Integrated Component Style) -->
+<div class="bg-slate-100 dark:bg-neutral-dark py-12 px-6 lg:px-12">
+<div class="container mx-auto">
+<div class="flex flex-wrap gap-6 justify-between">
+<div class="flex-1 min-w-[200px] flex flex-col gap-2 p-8 rounded-2xl bg-white dark:bg-accent-dark border border-slate-200 dark:border-primary/10 transition-transform hover:-translate-y-1">
+<span class="material-symbols-outlined text-primary text-3xl">terminal</span>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Proyectos Completados</p>
+<p class="text-3xl font-black dark:text-white">25+</p>
+</div>
+<div class="flex-1 min-w-[200px] flex flex-col gap-2 p-8 rounded-2xl bg-white dark:bg-accent-dark border border-slate-200 dark:border-primary/10 transition-transform hover:-translate-y-1">
+<span class="material-symbols-outlined text-primary text-3xl">support_agent</span>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Soporte Exitoso</p>
+<p class="text-3xl font-black dark:text-white">99%</p>
+</div>
+<div class="flex-1 min-w-[200px] flex flex-col gap-2 p-8 rounded-2xl bg-white dark:bg-accent-dark border border-slate-200 dark:border-primary/10 transition-transform hover:-translate-y-1">
+<span class="material-symbols-outlined text-primary text-3xl">schedule</span>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Experiencia</p>
+<p class="text-3xl font-black dark:text-white">4 Años</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Mobile Nav Bar (Bottom) -->
+<div class="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-t border-slate-200 dark:border-neutral-800 flex justify-around items-center px-4 py-3">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold uppercase">Inicio</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">code</span>
+<span class="text-[10px] font-bold uppercase">Proyectos</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase">Perfil</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">send</span>
+<span class="text-[10px] font-bold uppercase">Contacto</span>
+</a>
+</div>
+</div>
+</body></html>

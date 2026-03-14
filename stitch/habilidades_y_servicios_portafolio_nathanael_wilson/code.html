@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Habilidades y Servicios - Nathanael Wilson</title>
+<!-- BEGIN: Tailwind CSS Setup -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black: '#0a0a0a',
+              dark: '#121212',
+              red: '#ff0000',
+              accent: '#cc0000'
+            }
+          }
+        }
+      }
+    }
+  </script>
+<!-- END: Tailwind CSS Setup -->
+<!-- BEGIN: Custom Styles -->
+<style data-purpose="animations">
+    @keyframes progress-glow {
+      0%, 100% { box-shadow: 0 0 5px rgba(255, 0, 0, 0.5); }
+      50% { box-shadow: 0 0 15px rgba(255, 0, 0, 0.8); }
+    }
+    .skill-bar-fill {
+      animation: progress-glow 3s ease-in-out infinite;
+    }
+  </style>
+<!-- END: Custom Styles -->
+</head>
+<body class="bg-brand-black text-gray-100 font-sans antialiased">
+<!-- BEGIN: Main Section -->
+<main class="min-h-screen p-6 md:p-12 lg:p-20 flex flex-col gap-20">
+<!-- BEGIN: Skills Header -->
+<header class="text-center" data-purpose="section-header">
+<h1 class="text-4xl md:text-5xl font-extrabold tracking-tighter text-white uppercase italic">
+        Habilidades <span class="text-brand-red">&amp;</span> Servicios
+      </h1>
+<div class="h-1 w-24 bg-brand-red mx-auto mt-4"></div>
+<p class="mt-6 text-gray-400 max-w-2xl mx-auto">
+        Soluciones técnicas avanzadas y desarrollo web profesional bajo un enfoque de alto rendimiento.
+      </p>
+</header>
+<!-- END: Skills Header -->
+<!-- BEGIN: Technical Skills Grid -->
+<section data-purpose="technical-skills" id="habilidades">
+<h2 class="text-2xl font-bold mb-8 flex items-center gap-3">
+<span class="text-brand-red">01.</span> Habilidades Técnicas
+      </h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Skill Item: Support -->
+<div class="space-y-2" data-purpose="skill-item">
+<div class="flex justify-between items-end">
+<span class="text-sm font-semibold uppercase tracking-wider">Technical Support</span>
+<span class="text-brand-red font-mono">95%</span>
+</div>
+<div class="h-2 bg-zinc-800 rounded-full overflow-hidden">
+<div class="h-full bg-brand-red skill-bar-fill" style="width: 95%"></div>
+</div>
+</div>
+<!-- Skill Item: OS -->
+<div class="space-y-2" data-purpose="skill-item">
+<div class="flex justify-between items-end">
+<span class="text-sm font-semibold uppercase tracking-wider">Windows / MacOS</span>
+<span class="text-brand-red font-mono">90%</span>
+</div>
+<div class="h-2 bg-zinc-800 rounded-full overflow-hidden">
+<div class="h-full bg-brand-red skill-bar-fill" style="width: 90%"></div>
+</div>
+</div>
+<!-- Skill Item: Hardware -->
+<div class="space-y-2" data-purpose="skill-item">
+<div class="flex justify-between items-end">
+<span class="text-sm font-semibold uppercase tracking-wider">Hardware Maintenance</span>
+<span class="text-brand-red font-mono">88%</span>
+</div>
+<div class="h-2 bg-zinc-800 rounded-full overflow-hidden">
+<div class="h-full bg-brand-red skill-bar-fill" style="width: 88%"></div>
+</div>
+</div>
+<!-- Skill Item: Web Dev (HTML/CSS/JS) -->
+<div class="space-y-2" data-purpose="skill-item">
+<div class="flex justify-between items-end">
+<span class="text-sm font-semibold uppercase tracking-wider">HTML / CSS / JS</span>
+<span class="text-brand-red font-mono">85%</span>
+</div>
+<div class="h-2 bg-zinc-800 rounded-full overflow-hidden">
+<div class="h-full bg-brand-red skill-bar-fill" style="width: 85%"></div>
+</div>
+</div>
+<!-- Skill Item: Databases -->
+<div class="space-y-2" data-purpose="skill-item">
+<div class="flex justify-between items-end">
+<span class="text-sm font-semibold uppercase tracking-wider">Databases</span>
+<span class="text-brand-red font-mono">80%</span>
+</div>
+<div class="h-2 bg-zinc-800 rounded-full overflow-hidden">
+<div class="h-full bg-brand-red skill-bar-fill" style="width: 80%"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Technical Skills Grid -->
+<!-- BEGIN: Services Grid -->
+<section data-purpose="professional-services" id="servicios">
+<h2 class="text-2xl font-bold mb-8 flex items-center gap-3">
+<span class="text-brand-red">02.</span> Servicios
+      </h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Service: Soporte -->
+<div class="bg-brand-dark border border-zinc-800 p-8 hover:border-brand-red transition-all duration-300 group" data-purpose="service-card">
+<div class="mb-4 text-brand-red group-hover:scale-110 transition-transform">
+<svg class="w-10 h-10" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+</div>
+<h3 class="text-xl font-bold mb-3 text-white">Soporte Técnico</h3>
+<p class="text-sm text-gray-400 leading-relaxed">Asistencia remota y presencial para resolución de problemas críticos de software y conectividad.</p>
+</div>
+<!-- Service: Mantenimiento -->
+<div class="bg-brand-dark border border-zinc-800 p-8 hover:border-brand-red transition-all duration-300 group" data-purpose="service-card">
+<div class="mb-4 text-brand-red group-hover:scale-110 transition-transform">
+<svg class="w-10 h-10" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+</div>
+<h3 class="text-xl font-bold mb-3 text-white">Mantenimiento Preventivo</h3>
+<p class="text-sm text-gray-400 leading-relaxed">Limpieza física y optimización de hardware para prolongar la vida útil de tus equipos de cómputo.</p>
+</div>
+<!-- Service: OS Install -->
+<div class="bg-brand-dark border border-zinc-800 p-8 hover:border-brand-red transition-all duration-300 group" data-purpose="service-card">
+<div class="mb-4 text-brand-red group-hover:scale-110 transition-transform">
+<svg class="w-10 h-10" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+</div>
+<h3 class="text-xl font-bold mb-3 text-white">Instalación de S.O.</h3>
+<p class="text-sm text-gray-400 leading-relaxed">Formateo e instalación limpia de Windows, macOS o distribuciones Linux con drivers certificados.</p>
+</div>
+<!-- Service: Web Dev -->
+<div class="bg-brand-dark border border-zinc-800 p-8 hover:border-brand-red transition-all duration-300 group" data-purpose="service-card">
+<div class="mb-4 text-brand-red group-hover:scale-110 transition-transform">
+<svg class="w-10 h-10" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+</div>
+<h3 class="text-xl font-bold mb-3 text-white">Desarrollo Web</h3>
+<p class="text-sm text-gray-400 leading-relaxed">Creación de interfaces modernas, responsivas y optimizadas utilizando estándares web actuales.</p>
+</div>
+<!-- Service: Optimization -->
+<div class="bg-brand-dark border border-zinc-800 p-8 hover:border-brand-red transition-all duration-300 group lg:col-span-2" data-purpose="service-card">
+<div class="flex flex-col md:flex-row gap-6 items-start md:items-center">
+<div class="text-brand-red group-hover:rotate-12 transition-transform">
+<svg class="w-12 h-12" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M13 10V3L4 14h7v7l9-11h-7z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+</div>
+<div>
+<h3 class="text-xl font-bold mb-2 text-white">Optimización de Sistemas</h3>
+<p class="text-sm text-gray-400 leading-relaxed">Aceleración de sistemas lentos, eliminación de bloatware y configuración avanzada para máximo rendimiento en tareas pesadas.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Services Grid -->
+<!-- BEGIN: Footer Tagline -->
+<footer class="text-center border-t border-zinc-800 pt-8 mt-auto" data-purpose="page-footer">
+<p class="text-zinc-600 text-xs uppercase tracking-[0.3em]">
+        Nathanael Wilson • Professional Portfolio • MMXXIV
+      </p>
+</footer>
+<!-- END: Footer Tagline -->
+</main>
+<!-- END: Main Section -->
+</body></html>
